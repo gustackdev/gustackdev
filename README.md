@@ -1,11 +1,12 @@
+
 <h1 align="center">Gustavo Andrade</h1>
 
 <p align="center">
-  <strong>Full Stack Developer</strong> &nbsp;·&nbsp; Software Engineering
+  <strong>Full Stack Developer</strong> &nbsp;·&nbsp; Software Engineering Student
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1800&color=F2C230&center=true&vCenter=true&width=640&lines=C%23+%2F+.NET+%7C+Java+%7C+JavaScript;Web+Development+%26+Software+Design" alt="C# / .NET | Java | JavaScript" />
+  <strong>C# / .NET &nbsp;|&nbsp; Java &nbsp;|&nbsp; JavaScript &nbsp;|&nbsp; SQL</strong>
 </p>
 
 <p align="center">
@@ -18,35 +19,13 @@
 
 ## `01` &nbsp; About
 
-I'm a Full Stack Developer and Software Engineering student working with C#, Java and JavaScript.
+Software Engineering student focused on full-stack development, with an emphasis on backend development using C#/.NET and Java.
 
-My main interests are backend development, application logic and web development. I also work with object-oriented programming, data structures and relational databases.
-
-```csharp
-public class Developer
-{
-    public string Name => "Gustavo Andrade";
-    public string Focus => "Full Stack Development";
-
-    public string[] Languages =>
-        new[] { "C#", "Java", "JavaScript", "SQL" };
-}
-```
+My interests include application development, object-oriented programming, relational databases and web technologies. I continuously improve my technical skills through hands-on implementations and practical development exercises.
 
 ---
 
-## `02` &nbsp; Selected Projects
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[Developer Portfolio](https://github.com/gustackdev/Portfolio)** | Responsive website with dynamic project filtering, keyboard accessibility and contact form validation. | JavaScript, Tailwind CSS, Vite |
-| **[Public Library System](https://github.com/gustackdev/biblioteca-publica)** | Java console application for managing books, loans and reservations using a binary search tree, queues and stacks. | Java |
-| **[C# Learning](https://github.com/gustackdev/csharp-learning)** | C# exercises and small projects focused on object-oriented programming and .NET fundamentals. | C#, .NET |
-| **[Java Learning](https://github.com/gustackdev/java-learning)** | Java implementations covering OOP, programming fundamentals and application logic. | Java |
-
----
-
-## `03` &nbsp; Tech Stack
+## `02` &nbsp; Tech Stack
 
 **Backend & Languages**
 
@@ -63,7 +42,7 @@ public class Developer
 **Databases**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" />
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL and SQL" />
 </p>
 
 **Development Tools**
@@ -74,35 +53,20 @@ public class Developer
 
 ---
 
+## `03` &nbsp; Learning Repositories
+
+| Repository | Description | Stack |
+| :--- | :--- | :--- |
+| **[C# Learning](https://github.com/gustackdev/csharp-learning)** | Programming fundamentals, object-oriented programming and the .NET ecosystem through practical exercises. | C#, .NET |
+| **[Java Learning](https://github.com/gustackdev/java-learning)** | Java fundamentals, object-oriented programming and application logic through practical implementations. | Java |
+
+---
+
 ## `04` &nbsp; GitHub Activity
 
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=gustackdev&hide_border=true&background=0D1117&ring=F2C230&fire=F2C230&currStreakLabel=F2C230&sideLabels=D1D5DB&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=8B949E" alt="GitHub Streak Stats" />
 </div>
-
-<details>
-  <summary><b>Contribution Graph Animation</b></summary>
-
-  <br>
-
-  <div align="center">
-    <picture>
-      <source
-        media="(prefers-color-scheme: dark)"
-        srcset="https://raw.githubusercontent.com/gustackdev/gustackdev/output/github-contribution-grid-snake-dark.svg"
-      />
-      <source
-        media="(prefers-color-scheme: light)"
-        srcset="https://raw.githubusercontent.com/gustackdev/gustackdev/output/github-contribution-grid-snake.svg"
-      />
-      <img
-        alt="GitHub Contribution Snake"
-        src="https://raw.githubusercontent.com/gustackdev/gustackdev/output/github-contribution-grid-snake.svg"
-      />
-    </picture>
-  </div>
-
-</details>
 
 ---
 
